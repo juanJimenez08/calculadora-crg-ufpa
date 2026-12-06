@@ -1,0 +1,21 @@
+# Ambiente virtual e cache Python
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Artefatos de compilação PyInstaller
+build/
+dist/
+*.spec
+
+# Dados locais e documentos pessoais (privacidade)
+notas_crg.json
+notas_crg*.json
+*.pdf
+
+# SO / Editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
